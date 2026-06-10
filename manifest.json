@@ -2,7 +2,7 @@
   "name": "CCF Database",
   "short_name": "CCF",
   "description": "Campus Christian Fellowship attendance & member database",
-  "start_url": "/index.html",
+ "start_url": "./"
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0D1B3E",
